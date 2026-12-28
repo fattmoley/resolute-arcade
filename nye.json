@@ -1,0 +1,310 @@
+{
+ "version": 1,
+ "asOf": "December 28, 2026",
+ "event": "ReSolute New Year's Eve and Day Extravaganza",
+ "midnightUTC": "2026-12-31T05:00:00Z",
+ "venue": "H0L0",
+ "address": "1090 Wyckoff Ave, Ridgewood, Queens NY",
+ "tickets": "https://ra.co/events/2584328",
+ "rooms": [
+  {
+   "id": "holo",
+   "name": "H0L0",
+   "color": "#FB7185"
+  },
+  {
+   "id": "pan",
+   "name": "Pan",
+   "color": "#7F9BFF"
+  },
+  {
+   "id": "bar",
+   "name": "Bar",
+   "color": "#D9D24C"
+  }
+ ],
+ "sets": [
+  {
+   "id": "holo|ራሄል-rachel",
+   "room": "holo",
+   "start": 1260,
+   "end": 1440,
+   "artists": [
+    "ራሄል Rachel"
+   ]
+  },
+  {
+   "id": "holo|jada-lareign",
+   "room": "holo",
+   "start": 1440,
+   "end": 1620,
+   "artists": [
+    "Jada Lareign"
+   ]
+  },
+  {
+   "id": "holo|kenny-larkin",
+   "room": "holo",
+   "start": 1620,
+   "end": 1800,
+   "artists": [
+    "Kenny Larkin"
+   ]
+  },
+  {
+   "id": "holo|konstantin",
+   "room": "holo",
+   "start": 1800,
+   "end": 2040,
+   "artists": [
+    "Konstantin"
+   ]
+  },
+  {
+   "id": "holo|max-sprauer+rasho",
+   "room": "holo",
+   "start": 2040,
+   "end": 2280,
+   "artists": [
+    "Max Sprauer",
+    "Rasho"
+   ]
+  },
+  {
+   "id": "holo|boo-williams",
+   "room": "holo",
+   "start": 2280,
+   "end": 2400,
+   "artists": [
+    "Boo Williams"
+   ]
+  },
+  {
+   "id": "holo|eduardo-de-la-calle",
+   "room": "holo",
+   "start": 2400,
+   "end": 2580,
+   "artists": [
+    "Eduardo de la Calle"
+   ]
+  },
+  {
+   "id": "holo|dj-stingray-313",
+   "room": "holo",
+   "start": 2580,
+   "end": 2700,
+   "artists": [
+    "DJ Stingray 313"
+   ]
+  },
+  {
+   "id": "holo|dj-e-cology+lauren-flax",
+   "room": "holo",
+   "start": 2700,
+   "end": 2940,
+   "artists": [
+    "DJ E-Cology",
+    "Lauren Flax"
+   ],
+   "note": "DJ E-Cology is Eli Soul Clap"
+  },
+  {
+   "id": "holo|physical-therapy+ciel",
+   "room": "holo",
+   "start": 2940,
+   "end": 3180,
+   "artists": [
+    "Physical Therapy",
+    "Ciel"
+   ]
+  },
+  {
+   "id": "pan|amy-jor+connie",
+   "room": "pan",
+   "start": 1320,
+   "end": 1500,
+   "artists": [
+    "Amy Jor",
+    "Connie"
+   ]
+  },
+  {
+   "id": "pan|andrew-james-gustav",
+   "room": "pan",
+   "start": 1500,
+   "end": 1680,
+   "artists": [
+    "Andrew James Gustav"
+   ]
+  },
+  {
+   "id": "pan|shvili",
+   "room": "pan",
+   "start": 1680,
+   "end": 1860,
+   "artists": [
+    "Shvili"
+   ]
+  },
+  {
+   "id": "pan|goutham",
+   "room": "pan",
+   "start": 1860,
+   "end": 2040,
+   "artists": [
+    "Goutham"
+   ]
+  },
+  {
+   "id": "pan|natebytheway",
+   "room": "pan",
+   "start": 2040,
+   "end": 2220,
+   "artists": [
+    "Natebytheway"
+   ]
+  },
+  {
+   "id": "pan|honeyplex",
+   "room": "pan",
+   "start": 2220,
+   "end": 2400,
+   "artists": [
+    "Honeyplex"
+   ],
+   "note": "Amelia Holt b2b Seth Magoon"
+  },
+  {
+   "id": "pan|magda",
+   "room": "pan",
+   "start": 2400,
+   "end": 2580,
+   "artists": [
+    "Magda"
+   ]
+  },
+  {
+   "id": "pan|konrad-black",
+   "room": "pan",
+   "start": 2580,
+   "end": 2760,
+   "artists": [
+    "Konrad Black"
+   ]
+  },
+  {
+   "id": "pan|pizza-jazz",
+   "room": "pan",
+   "start": 2760,
+   "end": 2940,
+   "artists": [
+    "Pizza Jazz"
+   ],
+   "kind": "food",
+   "note": "Pizza from Pan and a jazzy playlist"
+  },
+  {
+   "id": "bar|kenia",
+   "room": "bar",
+   "start": 1320,
+   "end": 1500,
+   "artists": [
+    "Kenia"
+   ]
+  },
+  {
+   "id": "bar|willy-soul",
+   "room": "bar",
+   "start": 1500,
+   "end": 1680,
+   "artists": [
+    "Willy Soul"
+   ]
+  },
+  {
+   "id": "bar|john-everett+zayd",
+   "room": "bar",
+   "start": 1680,
+   "end": 1860,
+   "artists": [
+    "John Everett",
+    "Zayd"
+   ]
+  },
+  {
+   "id": "bar|gino-island",
+   "room": "bar",
+   "start": 1860,
+   "end": 2040,
+   "artists": [
+    "Gino Island"
+   ]
+  },
+  {
+   "id": "bar|lauren-ritter",
+   "room": "bar",
+   "start": 2040,
+   "end": 2100,
+   "artists": [
+    "Lauren Ritter"
+   ]
+  },
+  {
+   "id": "bar|lauren-ritter+maksim",
+   "room": "bar",
+   "start": 2100,
+   "end": 2280,
+   "artists": [
+    "Lauren Ritter",
+    "Maksim"
+   ]
+  },
+  {
+   "id": "bar|maksim",
+   "room": "bar",
+   "start": 2280,
+   "end": 2340,
+   "artists": [
+    "Maksim"
+   ]
+  },
+  {
+   "id": "bar|gui-machado",
+   "room": "bar",
+   "start": 2340,
+   "end": 2520,
+   "artists": [
+    "Gui Machado"
+   ]
+  },
+  {
+   "id": "bar|mink",
+   "room": "bar",
+   "start": 2520,
+   "end": 2700,
+   "artists": [
+    "Mink"
+   ]
+  },
+  {
+   "id": "bar|bruno-schmidt",
+   "room": "bar",
+   "start": 2700,
+   "end": 2880,
+   "artists": [
+    "Bruno Schmidt"
+   ]
+  },
+  {
+   "id": "bar|burchan-acar+ryan-king",
+   "room": "bar",
+   "start": 2880,
+   "end": 3180,
+   "artists": [
+    "Burchan Acar",
+    "Ryan King"
+   ],
+   "openEnd": true
+  }
+ ]
+}

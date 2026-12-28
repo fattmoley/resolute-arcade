@@ -439,10 +439,16 @@ function draw(){
   drawClaw();
 }
 function fit(){var r=cv.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1);var w=Math.max(200,Math.round(r.width*dpr));if(cv.width!==w){cv.width=w;cv.height=Math.round(w*TH/TW)}}
-function loop(){fit();clawStep();step();draw();requestAnimationFrame(loop)}
+/* Once the claw is idle and the pile has settled only the golden ball still glows, so the loop drops to a few plain redraws a second until something moves. The apps call rsPause while the tab is hidden. */
+var paused=false,still=0,snap=[],rest=false,frame=0;
+function moving(){if(claw.state!=='idle'||dir||claw.auto||claw.tx!==claw.x){still=0;return true}
+  var far=snap.length!==balls.length||balls.some(function(b,i){var s=snap[i];return s[0]!==b||Math.abs(s[1]-b.x)>1.5||Math.abs(s[2]-b.y)>1.5});
+  if(far){snap=balls.map(function(b){return [b,b.x,b.y]});still=0}return ++still<90}
+function loop(){requestAnimationFrame(loop);if(paused)return;rest=!moving();if(rest){if(++frame%8)return;fit();draw();return}fit();clawStep();step();draw()}
+window.rsPause=function(v){paused=!!v};
 
 /* ---------- flyers ---------- */
-function ensure(e){var n=('00'+e.b).slice(-3);if(!bundles[n])bundles[n]=fetch('b'+n+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()});return bundles[n].then(function(a){return 'data:image/jpeg;base64,'+a[e.i]})}
+function ensure(e){var n=('00'+e.b).slice(-3);if(!bundles[n])bundles[n]=fetch('b'+n+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).catch(function(x){delete bundles[n];throw x});return bundles[n].then(function(a){return 'data:image/jpeg;base64,'+a[e.i]})}
 function when(d){if(/^\d{4}$/.test(d))return d;try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'})}catch(x){return d}}
 var SRC={ra:'From Resident Advisor',fb:'From Facebook',site:'From the old website',ig:'From Instagram'};
 function row(k,v){var d=document.createElement('div'),a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k;b.textContent=v;d.appendChild(a);d.appendChild(b);return d}
@@ -558,7 +564,7 @@ function hold(el,d){function on(ev){ev.preventDefault();if(claw.state==='idle'){
   el.addEventListener('keydown',function(ev){if(ev.key===' '||ev.key==='Enter'){ev.preventDefault();if(claw.state==='idle'){claw.tx=Math.max(HOLE+34,Math.min(TW-26,claw.x+d*30));claw.auto=false}}})}
 hold($('left'),-1);hold($('right'),1);
 $('drop').addEventListener('click',startDrop);
-$('shake').addEventListener('click',function(){balls.forEach(function(b){if(!b.held&&!b.hole){b.vx+=(Math.random()-.5)*14;b.vy-=4+Math.random()*9}});say('Rummaging',1800);beep(90,.25,'sawtooth',.04)});
+$('shake').addEventListener('click',function(){still=0;balls.forEach(function(b){if(!b.held&&!b.hole){b.vx+=(Math.random()-.5)*14;b.vy-=4+Math.random()*9}});say('Rummaging',1800);beep(90,.25,'sawtooth',.04)});
 $('era').addEventListener('change',function(){setEra(this.value);say('Reloaded with '+this.options[this.selectedIndex].text,3000)});
 $('snd').addEventListener('click',function(){sound=!sound;this.textContent=sound?'Sound on':'Sound off';this.setAttribute('aria-pressed',sound);beep(660,.1)});
 $('again').addEventListener('click',closePrize);
@@ -575,11 +581,12 @@ document.addEventListener('keyup',function(ev){if(ev.key==='ArrowLeft'||ev.key==
 
 /* ---------- go ---------- */
 load();
-fetch('index.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+function start(){fetch('index.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
   DATA=d;count();setEra('all');
   var c={ra:0,fb:0,site:0,ig:0};d.forEach(function(e){c[e.s]=(c[e.s]||0)+1});
   say('Ready. Tap the glass.',4000);
-}).catch(function(){say('The archive did not load. Reload the page.',60000)});
+}).catch(function(){say('The archive did not load. Tap here to try again.',6e8);$('lcd').onclick=function(){$('lcd').onclick=null;say('Trying again',60000);start()}})}
+start();
 requestAnimationFrame(loop);
 })();
 
