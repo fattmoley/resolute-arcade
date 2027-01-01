@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "asOf": "January 1, 2027",
  "event": "ReSolute New Year's Eve and Day Extravaganza",
  "midnightUTC": "2026-12-31T05:00:00Z",
@@ -175,21 +175,21 @@
    "note": "Amelia Holt b2b Seth Magoon"
   },
   {
-   "id": "pan|magda",
+   "id": "pan|mac-briggs",
    "room": "pan",
    "start": 2460,
    "end": 2640,
    "artists": [
-    "Magda"
+    "Mac Briggs"
    ]
   },
   {
-   "id": "pan|mac-briggs",
+   "id": "pan|magda",
    "room": "pan",
    "start": 2640,
    "end": 2820,
    "artists": [
-    "Mac Briggs"
+    "Magda"
    ]
   },
   {
