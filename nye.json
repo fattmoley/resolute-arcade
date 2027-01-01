@@ -1,6 +1,6 @@
 {
- "version": 1,
- "asOf": "December 28, 2026",
+ "version": 3,
+ "asOf": "January 1, 2027",
  "event": "ReSolute New Year's Eve and Day Extravaganza",
  "midnightUTC": "2026-12-31T05:00:00Z",
  "venue": "H0L0",
@@ -28,7 +28,7 @@
    "id": "holo|ራሄል-rachel",
    "room": "holo",
    "start": 1260,
-   "end": 1440,
+   "end": 1410,
    "artists": [
     "ራሄል Rachel"
    ]
@@ -36,10 +36,10 @@
   {
    "id": "holo|jada-lareign",
    "room": "holo",
-   "start": 1440,
+   "start": 1410,
    "end": 1620,
    "artists": [
-    "Jada Lareign"
+    "JADALAREIGN"
    ]
   },
   {
@@ -55,7 +55,7 @@
    "id": "holo|konstantin",
    "room": "holo",
    "start": 1800,
-   "end": 2040,
+   "end": 2010,
    "artists": [
     "Konstantin"
    ]
@@ -63,20 +63,20 @@
   {
    "id": "holo|max-sprauer+rasho",
    "room": "holo",
-   "start": 2040,
-   "end": 2280,
+   "start": 2010,
+   "end": 2220,
    "artists": [
     "Max Sprauer",
     "Rasho"
    ]
   },
   {
-   "id": "holo|boo-williams",
+   "id": "holo|mink",
    "room": "holo",
-   "start": 2280,
+   "start": 2220,
    "end": 2400,
    "artists": [
-    "Boo Williams"
+    "Mink"
    ]
   },
   {
@@ -159,7 +159,7 @@
    "id": "pan|natebytheway",
    "room": "pan",
    "start": 2040,
-   "end": 2220,
+   "end": 2280,
    "artists": [
     "Natebytheway"
    ]
@@ -167,8 +167,8 @@
   {
    "id": "pan|honeyplex",
    "room": "pan",
-   "start": 2220,
-   "end": 2400,
+   "start": 2280,
+   "end": 2460,
    "artists": [
     "Honeyplex"
    ],
@@ -177,26 +177,26 @@
   {
    "id": "pan|magda",
    "room": "pan",
-   "start": 2400,
-   "end": 2580,
+   "start": 2460,
+   "end": 2640,
    "artists": [
     "Magda"
    ]
   },
   {
-   "id": "pan|konrad-black",
+   "id": "pan|mac-briggs",
    "room": "pan",
-   "start": 2580,
-   "end": 2760,
+   "start": 2640,
+   "end": 2820,
    "artists": [
-    "Konrad Black"
+    "Mac Briggs"
    ]
   },
   {
    "id": "pan|pizza-jazz",
    "room": "pan",
-   "start": 2760,
-   "end": 2940,
+   "start": 2820,
+   "end": 3060,
    "artists": [
     "Pizza Jazz"
    ],
@@ -204,12 +204,12 @@
    "note": "Pizza from Pan and a jazzy playlist"
   },
   {
-   "id": "bar|kenia",
+   "id": "bar|mfwiley",
    "room": "bar",
    "start": 1320,
    "end": 1500,
    "artists": [
-    "Kenia"
+    "MFWiley"
    ]
   },
   {
@@ -278,12 +278,12 @@
    ]
   },
   {
-   "id": "bar|mink",
+   "id": "bar|monile",
    "room": "bar",
    "start": 2520,
    "end": 2700,
    "artists": [
-    "Mink"
+    "Monile"
    ]
   },
   {
